@@ -1,0 +1,12 @@
+# Ignore Apple DMG font archives
+*.dmg
+
+# Ignore extracted font files
+extracted_fonts/
+
+# Ignore log files from extraction script
+appleFontExtraction.*.log
+
+# Ignore other temp files
+mnt_temp/
+temp_*/
